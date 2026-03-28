@@ -1,0 +1,3 @@
+﻿  yakovleva-pr14.cpp
+C:\Users\Админ\Documents\программки\C++\yakovleva-pr14\yakovleva-pr14.cpp(113,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  yakovleva-pr14.vcxproj -> C:\Users\Админ\Documents\программки\C++\yakovleva-pr14\x64\Debug\yakovleva-pr14.exe
